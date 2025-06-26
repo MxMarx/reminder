@@ -133,7 +133,7 @@ class Reminder(object):
 
             body = f"{users}: [⬆]({link}) {self.message}"
 
-            if self.recur_every or self.cron_tab:
+            if (self.recur_every or self.cron_tab) and self.bot.config["next_reminder_notification"]:
                 body += f"\n\nReminding again {self.formatted_time(user_info)}." \
                         f" Reply `!{self.bot.base_command[0]} {self.bot.cancel_command[0]}` to stop."
 

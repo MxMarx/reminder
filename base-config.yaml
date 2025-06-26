@@ -31,6 +31,9 @@ cancel_command:
 # If verbose is true, display full confirmation messages. If false, confirm by reacting with :thumbs-up:
 verbose: true
 
+# Send information when the reminder runs next
+next_reminder_notification: true
+
 # Rate limit for individual users, as the number of reminders allowed to fire in an interval
 rate_limit: 10
 rate_limit_minutes: 60
